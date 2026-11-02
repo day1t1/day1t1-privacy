@@ -27,11 +27,17 @@
     .danger { background:rgba(255,155,61,.10); border:1px solid rgba(255,155,61,.40); border-radius:12px; padding:14px 16px; margin-top:12px; }
     .danger b { color:var(--warn); }
     .en { direction:ltr; text-align:left; }
-    .toggle { text-align:center; margin:16px 0; }
-    .toggle a { color:var(--accent); text-decoration:none; font-weight:700; border:1px solid var(--border); padding:8px 16px; border-radius:20px; }
     footer { text-align:center; color:var(--muted); font-size:12px; margin-top:28px; }
     hr { border:none; border-top:1px solid var(--border); margin:26px 0; }
     a { color:var(--accent); }
+    /* Header links: pill buttons that wrap with a fixed gap. They used to be
+       inline links with vertical padding, so wrapped lines overlapped on an
+       iPhone-width screen (Omar, scenario 150). */
+    .links { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:10px; margin:16px 0; padding:0; list-style:none; }
+    .links a { display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:40px; max-width:100%; padding:8px 16px; border:1px solid var(--border); border-radius:999px; background:rgba(255,255,255,.02); color:var(--accent); text-decoration:none; font-weight:700; font-size:14px; line-height:1.35; text-align:center; }
+    .links a:hover, .links a:focus-visible { border-color:var(--accent); outline:none; }
+    .links a[aria-current="page"] { background:rgba(18,182,168,.12); border-color:rgba(18,182,168,.45); color:var(--ink); }
+    @media (max-width:380px) { .links { gap:8px; } .links a { padding:8px 12px; font-size:13px; } }
   </style>
 </head>
 <body>
@@ -42,7 +48,12 @@
       <div class="sub muted">آخر تحديث: 2026-11-01 (لإصدار 1.8.53) · التواصل: support@day1t1.com</div>
     </header>
 
-    <div class="toggle"><a href="#en">English ↓</a></div>
+    <nav class="links" aria-label="Day1T1">
+      <a href="#en">English ↓</a>
+      <a href="./index.html">سياسة الخصوصية · Privacy</a>
+      <a href="./terms.html" aria-current="page">شروط الخدمة · Terms</a>
+      <a href="./delete-account.html">حذف الحساب · Delete account</a>
+    </nav>
 
     <!-- ============ العربية ============ -->
     <div class="card">

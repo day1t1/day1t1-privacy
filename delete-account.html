@@ -30,6 +30,14 @@
     table { width:100%; border-collapse:collapse; font-size:14px; margin-top:8px; }
     th, td { border:1px solid var(--border); padding:8px 10px; text-align:start; }
     th { color:var(--accent); }
+    /* Header links: pill buttons that wrap with a fixed gap. They used to be
+       inline links with vertical padding, so wrapped lines overlapped on an
+       iPhone-width screen (Omar, scenario 150). */
+    .links { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:10px; margin:16px 0; padding:0; list-style:none; }
+    .links a { display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:40px; max-width:100%; padding:8px 16px; border:1px solid var(--border); border-radius:999px; background:rgba(255,255,255,.02); color:var(--accent); text-decoration:none; font-weight:700; font-size:14px; line-height:1.35; text-align:center; }
+    .links a:hover, .links a:focus-visible { border-color:var(--accent); outline:none; }
+    .links a[aria-current="page"] { background:rgba(18,182,168,.12); border-color:rgba(18,182,168,.45); color:var(--ink); }
+    @media (max-width:380px) { .links { gap:8px; } .links a { padding:8px 12px; font-size:13px; } }
   </style>
 </head>
 <body>
@@ -39,6 +47,13 @@
       <div class="sub">حذف الحساب والبيانات · Delete Account &amp; Data</div>
       <div class="sub">آخر تحديث: 2026-11-01 · Last updated: 2026-11-01</div>
     </header>
+
+    <nav class="links" aria-label="Day1T1">
+      <a href="#en">English ↓</a>
+      <a href="./index.html">سياسة الخصوصية · Privacy</a>
+      <a href="./terms.html">شروط الخدمة · Terms</a>
+      <a href="./delete-account.html" aria-current="page">حذف الحساب · Delete account</a>
+    </nav>
 
     <!-- ============ العربية ============ -->
     <div class="card">
@@ -68,7 +83,7 @@
         <tr><td>أثر إيصال الاشتراك عند المتجر (بصمة رمز الشراء ومعرّف المعاملة والمنتج وتاريخ الانتهاء وهل استُرد)</td><td>يبقى، كي لا يُفعَّل إيصالٌ مستردٌّ أو حيٌّ على حسابٍ جديد. لا يحمل بريدك ولا رمز الشراء نفسه ولا أي بيانات صحية، ويُحذف تلقائيًّا بعد سنةٍ من حذف الحساب أو من انتهاء الاشتراك المسجَّل، أيّهما أبعد.</td></tr>
         <tr><td>النسخ الاحتياطية التي صدّرتها بنفسك خارج التطبيق</td><td>تبقى تحت تحكّمك أنت (احذفها يدويًا إن أردت)</td></tr>
         <tr><td>أثرٌ مُجزّأ (hash) لمعرّف الجهاز وللبريد لمنع تكرار التجربة المجانية</td><td>يبقى، لأن غرضه وحده منع تجربةٍ ثانية بحسابٍ جديد، ثم يُحذف تلقائيًا بعد 24 شهرًا من أوّل تجربة. لا يُربط بحسابك ولا يمكن استرجاع البريد منه.</td></tr>
-        <tr><td>أثرٌ مُجزّأ لبريدٍ ارتدّت عنه رسائلنا (إن حدث)</td><td>يبقى، كي لا نعيد إرسال رموز الدخول إلى عنوانٍ لا يستقبلها. لا يحمل البريد نفسه.</td></tr>
+        <tr><td>أثرٌ مُجزّأ لبريدٍ ارتدّت عنه رسائلنا (إن حدث)</td><td>يبقى سنةً من آخر ارتداد، كي لا نعيد إرسال رموز الدخول إلى عنوانٍ لا يستقبلها، ثم يُحذف. لا يحمل البريد نفسه.</td></tr>
       </table>
       <h3>حذف بيانات دون حذف الحساب</h3>
       <p>لست مضطرًا إلى حذف حسابك كي تحذف بيانات منه. يمكنك حذف أي سجلّ في
@@ -88,7 +103,7 @@
     <hr />
 
     <!-- ============ English ============ -->
-    <div class="card en">
+    <div class="card en" id="en">
       <h2>How to delete your Day1T1 account and data</h2>
 
       <h3>Option 1 — In the app (immediate)</h3>
@@ -115,7 +130,7 @@
         <tr><td>A record of the subscription receipt's store keys (a hash of the purchase token, the transaction id, the product, expiry and whether it was refunded)</td><td>Kept, so a refunded or still-active receipt cannot be activated on a new account. It carries no email, no purchase token itself, and no health data, and it is deleted automatically one year after the account deletion or the recorded subscription expiry, whichever is later.</td></tr>
         <tr><td>Backups you exported yourself outside the app</td><td>Remain under your own control (delete manually if desired)</td></tr>
         <tr><td>A hash of the device identifier and of the email, to prevent repeated free trials</td><td>Kept, because its only purpose is to stop a second trial on a new account, then deleted automatically 24 months after the first trial. It is not linked to your account, and the email cannot be recovered from it.</td></tr>
-        <tr><td>A hash of an email address our messages bounced from (if any)</td><td>Kept, so we do not resend sign-in codes to an address that does not receive them. It does not hold the email itself.</td></tr>
+        <tr><td>A hash of an email address our messages bounced from (if any)</td><td>Kept for one year after the last bounce, so we do not resend sign-in codes to an address that does not receive them, then deleted. It does not hold the email itself.</td></tr>
       </table>
       <h3>Deleting data without deleting your account</h3>
       <p>You do not have to delete your account in order to delete data from
