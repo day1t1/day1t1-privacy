@@ -55,12 +55,13 @@
   <div class="wrap">
     <header>
       <div class="logo">Day1T1</div>
-      <div class="sub">سياسة الخصوصية · Privacy Policy</div>
-      <div class="sub muted">آخر تحديث: 2026-12-13 (لإصدار 1.8.55) · Last updated: 2026-12-13 (version 1.8.55) · التواصل: support@day1t1.com</div>
+      <div class="sub">سياسة الخصوصية · Privacy Policy · Politique de confidentialité</div>
+      <div class="sub muted">آخر تحديث: 2026-12-13 (لإصدار 1.8.55) · Last updated: 2026-12-13 (version 1.8.55) · Mise à jour : 2026-12-13 · التواصل: support@day1t1.com</div>
     </header>
 
     <nav class="links" aria-label="Day1T1">
       <a href="#en">English ↓</a>
+      <a href="#fr">Français ↓</a>
       <a href="./index.html" aria-current="page">سياسة الخصوصية · Privacy</a>
       <a href="./terms.html">شروط الخدمة · Terms</a>
       <a href="./delete-account.html">حذف الحساب · Delete account</a>
@@ -428,7 +429,187 @@
       <div class="note">⚠️ <b>Medical notice:</b> Day1T1 is an advisory tool. It does not replace your doctor and makes no treatment decisions. Sensor readings are for information: if one doesn't match how you feel, confirm with a fingerstick before dosing.</div>
     </div>
 
-    <footer>© Day1T1 — 2026. جميع الحقوق محفوظة · All rights reserved.</footer>
+    <!-- ============ Français ============ -->
+    <div class="card en" id="fr" lang="fr">
+      <h2>Introduction</h2>
+      <p><b>Day1T1</b> est une application d'aide que les personnes atteintes de diabète de type 1 et leurs familles utilisent pour enregistrer et suivre leurs mesures. Cette politique explique ce que nous collectons, pourquoi, avec qui nous le partageons et comment le supprimer.</p>
+
+      <h3>Données que nous collectons</h3>
+      <ul>
+        <li><b>Données du compte :</b> votre adresse e-mail (connexion par un code envoyé à votre e-mail, ou par mot de passe), et votre mot de passe si vous en définissez un (le fournisseur d'authentification le conserve haché, jamais en clair ; nous ne le voyons jamais).</li>
+        <li><b>Votre profil :</b> nom, téléphone, date de naissance, ville et pays, sexe, profession, poids et taille, âge au diagnostic, autres problèmes de santé que vous saisissez, type de traitement et doses d'insuline, ainsi que le ratio glucidique, le facteur de sensibilité et les objectifs que vous avez saisis. Et votre <b>photo de profil</b> si vous en choisissez une : elle est réduite sur votre téléphone, puis conservée dans votre profil ; elle est donc synchronisée avec votre copie sur notre serveur et restaurée avec elle.</li>
+        <li><b>Données de santé que vous saisissez ou importez :</b> mesures de glycémie (saisies, depuis un lecteur Bluetooth, depuis un capteur de glucose en continu que vous connectez, ou depuis un fichier de capteur), repas et glucides, doses d'insuline, stylos et sites d'injection, activité physique, hypoglycémies, évaluations d'acidocétose, mode jour de maladie et leurs notes de suivi, résultats d'analyses, médicaments, vitamines, eau, sommeil et humeur, rendez-vous, notes.</li>
+        <li><b>Données des personnes dont vous vous occupez :</b> si vous créez un profil pour votre enfant ou un parent, son nom et ses données de santé sont conservés et synchronisés comme les vôtres, et votre liste de profils (leurs noms) fait partie de votre copie sur notre serveur. Si vous liez son e-mail à ce profil (Pro Plus), nous envoyons à cette adresse un e-mail de consentement contenant votre nom, votre e-mail et un code à six chiffres ; tant que le code n'est pas confirmé, nous ne conservons qu'un hachage de l'adresse et du code, supprimé au bout d'un jour. Une fois confirmé, un compte est créé pour cet e-mail et lié au profil.</li>
+        <li><b>Accompagnants :</b> l'e-mail de la personne que vous invitez comme accompagnant. Nous le conservons dans l'invitation pour qu'elle apparaisse dans son application lorsqu'elle se connecte avec cette adresse — nous ne lui envoyons pas d'e-mail d'invitation. Une fois l'invitation acceptée, son e-mail reste dans le lien de suivi pour que vous puissiez voir qui vous suit. Un accompagnant voit votre nom tel qu'il apparaît dans votre profil et votre dernière mesure (y compris la dernière mesure de votre capteur si vous en connectez un), et reçoit l'alerte d'hypoglycémie (y compris une hypoglycémie lue par votre capteur pendant que l'application est ouverte), l'alerte de risque d'acidocétose, ainsi que les alertes d'hyperglycémie sévère et de repas riche en glucides si vous les activez. Une alerte contient votre nom, la valeur de glycémie pour une hypoglycémie et, pour le risque d'acidocétose, le fait que l'évaluation était à haut risque et votre dernière valeur de cétones si vous l'avez mesurée. Nous conservons le jeton de notification de son appareil pour les lui délivrer.</li>
+        <li><b>Lecteur Bluetooth (lorsque vous en connectez un) :</b> nous lisons uniquement ses mesures, leurs heures et leur type. Le numéro de série du lecteur est haché sur votre téléphone, et seul ce hachage est conservé, dans les identifiants des mesures, pour éviter les doublons. L'application n'envoie aucune commande au lecteur, et le Bluetooth sert uniquement à le lire. Sur Android 11 et versions antérieures, le système exige l'autorisation de localisation pour toute recherche Bluetooth ; elle n'est donc demandée que pour cela — l'application ne lit ni ne collecte jamais votre position. La liste des lecteurs que vous avez associés (nom, modèle et identifiant Bluetooth du lecteur) est conservée sur ce téléphone uniquement et n'est pas synchronisée ; les mesures du lecteur entrent dans votre journal et sont synchronisées comme le reste de vos données de santé.</li>
+        <li><b>Capteur de glucose en continu (CGM), lorsque vous en connectez un (Pro Plus) :</b> l'application lit vos mesures depuis <b>votre propre site Nightscout</b>, ou depuis un <b>fichier CSV</b> que vous exportez vous-même depuis le service de votre capteur (comme LibreView ou Dexcom Clarity) et que vous choisissez sur votre téléphone. L'adresse de votre site et votre jeton d'accès restent uniquement sur votre téléphone : le jeton dans le stockage sécurisé du système (Keychain sur iPhone, Keystore sur Android), et l'adresse dans les réglages de l'application sur le téléphone. Votre téléphone les envoie directement à votre seul site pour récupérer vos mesures. Ils ne passent jamais par notre serveur, ne font pas partie de la copie synchronisée et ne sont envoyés à personne d'autre. L'application ne se connecte pas aux services d'Abbott ou de Dexcom.</li>
+        <li><b>Mesures du capteur :</b> conservées dans une base de données séparée sur votre téléphone pendant 14 jours, par profil, et ne faisant pas partie de la copie synchronisée. L'application ne les récupère que lorsqu'elle est ouverte. Si vous avez un accompagnant, l'application envoie à notre serveur votre dernière mesure du capteur et sa tendance dans l'instantané d'état que voient vos accompagnants, au plus une fois toutes les cinq minutes pendant l'arrivée des mesures, et chaque instantané remplace le précédent. Si le capteur lit une hypoglycémie et qu'une alerte est envoyée à votre accompagnant, la valeur de glycémie est conservée dans l'enregistrement de l'alerte. Ce qui entre dans votre journal à partir de ces mesures, c'est-à-dire une mesure que vous enregistrez lorsque vous saisissez une mesure, un repas, une activité ou une hypoglycémie, et les jours que vous importez depuis un fichier CSV, devient une partie de vos données de santé et se synchronise avec votre compte comme le reste.</li>
+        <li><b>Ce que vous envoyez aux fonctions intelligentes (après votre accord) :</b> photos ou descriptions de repas, photos ou fichiers PDF d'analyses que vous téléversez, et vos questions à l'assistant — voir « IA » ci-dessous. Ils passent par notre serveur et nous ne les conservons pas.</li>
+        <li><b>Codes-barres :</b> le numéro du code-barres que vous scannez, que votre téléphone envoie uniquement à Open Food Facts.</li>
+        <li><b>Prévention des abus de l'essai gratuit :</b> un hachage salé à sens unique (SHA-256) de l'identifiant de votre appareil et de votre e-mail, avec le nombre de requêtes d'essai utilisées. Pour confirmer que l'appareil est authentique, nous envoyons un jeton généré par votre téléphone à Google Play Integrity ou à Apple DeviceCheck. Pour limiter la création de nombreux comptes d'essai depuis un même réseau, nous conservons un hachage de votre adresse réseau (pas l'adresse elle-même) salé avec la date du jour, supprimé au bout de deux jours.</li>
+        <li><b>Compteur de requêtes IA :</b> le nombre de requêtes que vous avez utilisées, pour appliquer la limite de votre formule.</li>
+        <li><b>Abonnement (lorsque vous en achetez un) :</b> le reçu d'achat que nous recevons de Google Play ou de l'App Store (le produit, le jeton d'achat et son hachage, l'identifiant de transaction ou le numéro de commande, la plateforme et la date d'expiration), les avis de renouvellement, d'annulation ou de remboursement du store, ainsi que votre formule actuelle et son expiration, afin d'activer et de vérifier votre abonnement et d'empêcher la réutilisation d'un reçu. Nous ne recevons jamais les données de votre carte ou de paiement.</li>
+        <li><b>Le dernier jour où vous avez ouvert l'application :</b> une fois par jour, l'application enregistre sur notre serveur la date (pas l'heure) et si vous avez terminé la configuration (votre ratio glucidique est défini). Nous l'utilisons uniquement pour savoir combien de personnes continuent d'utiliser l'application ; rien de ce que vous y avez fait ni de l'endroit où vous étiez n'est enregistré.</li>
+        <li><b>Rapports de plantage :</b> lorsque l'application plante, elle envoie un rapport technique à Firebase Crashlytics, dont l'e-mail, les identifiants et les valeurs de santé sont retirés.</li>
+        <li><b>Saisie vocale (si utilisée) :</b> le service de reconnaissance vocale de votre téléphone (d'Apple ou de Google) transforme votre voix en texte. Nous ne recevons ni ne conservons l'audio.</li>
+        <li><b>Notifications :</b> les rappels sont programmés sur votre appareil. Tant que vous êtes connecté, nous conservons le jeton de notification de votre appareil, sa plateforme et la langue de l'application, afin que les alertes qui vous sont destinées, comme celles d'une personne que vous suivez en tant qu'accompagnant, vous parviennent dans votre langue.</li>
+      </ul>
+
+      <h3>Comment nous les utilisons</h3>
+      <p>Pour faire fonctionner les fonctions de l'application : saisie, calculs indicatifs, rappels, rapports, synchronisation entre vos appareils, accompagnants et gestion des profils, et les fonctions intelligentes que vous demandez ; pour empêcher les essais gratuits répétés ; pour savoir combien de personnes continuent d'utiliser l'application (la date de la dernière ouverture uniquement) ; et pour mesurer les résultats de nos publicités. <b>Nous ne vendons pas vos données, n'utilisons jamais vos données de santé à des fins publicitaires et n'affichons aucune publicité dans l'application.</b> Nous mesurons les résultats de nos propres publicités en dehors de l'application avec trois événements seulement via Meta (voir « Services de mesure Meta »).</p>
+
+      <h3>Où les données sont stockées</h3>
+      <ul>
+        <li><b>Localement sur votre appareil</b> (base de données sur l'appareil).</li>
+        <li><b>Sur notre serveur (Supabase) :</b> tant que vous êtes connecté, <b>vos dossiers de santé et votre profil — y compris votre nom et votre photo de profil si vous en avez défini une — sont synchronisés automatiquement avec votre compte</b>, ainsi que les profils des personnes dont vous vous occupez et leurs noms, et les mesures du capteur que vous avez confirmées, pour que tout soit restauré sur un nouveau téléphone. Également les données de compte, d'abonnement et d'accompagnants (y compris votre nom dans l'instantané d'état, et les e-mails des personnes que vous avez invitées ou dont vous avez lié l'e-mail). Personne d'autre n'y a accès, sauf ceux que vous choisissez : un parent qui a lié votre profil à votre e-mail voit et saisit dans votre dossier tant que cette gestion dure, et un accompagnant que vous invitez ne voit que votre dernière mesure et les alertes que vous autorisez. Le stockage est chiffré au repos et le transport utilise HTTPS ; il ne s'agit pas d'un chiffrement avec votre propre mot de passe.</li>
+        <li>Ce que vous envoyez aux fonctions d'IA passe par notre serveur vers Google Gemini uniquement pour exécuter votre demande, et n'est pas conservé sur notre serveur.</li>
+        <li>Un fichier de sauvegarde que vous exportez vous-même peut être protégé par un mot de passe (AES-256-GCM).</li>
+      </ul>
+
+      <h3>IA (Google Gemini)</h3>
+      <p>Les fonctions intelligentes — analyse d'une photo ou d'une description de repas, lecture d'un compte rendu d'analyses (photo ou PDF), l'assistant, les résumés intelligents, les explications de l'analyse des tendances et le plan alimentaire — envoient, via notre serveur, au service <b>Gemini de Google</b> :</p>
+      <ul>
+        <li>la photo ou la description du repas et son poids ;</li>
+        <li>la photo ou le fichier du compte rendu d'analyses tel quel, <b>qui peut montrer votre nom et votre numéro de dossier</b> ;</li>
+        <li>votre question et les derniers messages de la conversation, avec un résumé chiffré de vos données (glycémie moyenne, temps dans la cible, nombre d'hypoglycémies et d'hyperglycémies, insuline active, noms de vos médicaments, vos dernières analyses) ;</li>
+        <li>les chiffres agrégés derrière les résumés, et les constats de l'analyse des tendances calculés sur votre téléphone (pas vos mesures elles-mêmes) lorsque vous demandez à ce qu'ils soient expliqués ;</li>
+        <li>pour le plan alimentaire : âge, sexe, poids, taille, objectif, les autres problèmes de santé que vous avez saisis dans votre profil, et un résumé des mesures sur 14 jours (moyenne, nombre de mesures, hypoglycémies et hyperglycémies) — <b>aucune dose d'insuline</b>.</li>
+      </ul>
+      <p><b>Rien n'est envoyé avant votre accord</b> sur un écran affiché une seule fois avant votre première demande, et vous pouvez modifier votre choix à tout moment dans Réglages → Application → « Fonctions intelligentes et vos données ». Les photos, fichiers et textes sont envoyés uniquement pour exécuter la demande puis supprimés ; <b>nous ne les stockons pas sur nos serveurs</b>. Les valeurs que vous enregistrez à partir d'un résultat font partie de vos données de santé. Nous utilisons le service payant de Google, dans le cadre duquel Google n'utilise pas ces données pour entraîner ses modèles.</p>
+
+      <h3>Durée de conservation des données</h3>
+      <p>Nous conservons chaque type de données uniquement pendant la durée indiquée ci-dessous :</p>
+      <table>
+        <tr><th>Données</th><th>Durée de conservation</th></tr>
+        <tr>
+          <td>Vos données de santé sur votre appareil</td>
+          <td>Conservées jusqu'à ce que vous les supprimiez, supprimiez votre compte ou désinstalliez l'application. Nous ne supprimons jamais automatiquement quoi que ce soit de votre journal sur votre appareil.</td>
+        </tr>
+        <tr>
+          <td>Copie de synchronisation dans le cloud (vos dossiers de santé, votre profil, votre nom et votre photo de profil, et les profils des personnes dont vous vous occupez)</td>
+          <td>Conservée tant que votre compte existe et remplacée à chaque modification. Supprimée définitivement lorsque vous supprimez votre compte.</td>
+        </tr>
+        <tr>
+          <td>Données du compte (e-mail et authentification)</td>
+          <td>Conservées tant que votre compte existe. Supprimées définitivement lorsque vous supprimez votre compte.</td>
+        </tr>
+        <tr>
+          <td>Photos et descriptions de repas, photos et fichiers d'analyses, questions à l'assistant, et ce qui est envoyé pour les résumés, l'analyse des tendances et le plan alimentaire</td>
+          <td><b>Nous ne les stockons pas.</b> Ils sont envoyés à Google Gemini pour exécuter cette seule demande et ne sont pas enregistrés sur nos serveurs. (Les valeurs que vous enregistrez à partir d'un résultat font partie de vos données de santé.)</td>
+        </tr>
+        <tr>
+          <td>Lien de partage du rapport pour le médecin (et la copie du rapport qu'il ouvre, qui affiche votre nom, votre âge et vos mesures)</td>
+          <td>Le lien cesse de fonctionner <b>7 jours</b> après sa création, ou dès que vous l'arrêtez dans l'application. L'arrêter supprime immédiatement la copie du rapport de notre serveur ; si vous le laissez expirer, la copie est supprimée automatiquement <b>30 jours</b> après son expiration.</td>
+        </tr>
+        <tr>
+          <td>Code d'invitation d'accompagnant</td>
+          <td>Expire au bout de <b>24 heures</b> ou à la première utilisation, selon ce qui arrive en premier.</td>
+        </tr>
+        <tr>
+          <td>Invitation d'accompagnant par e-mail (avec l'adresse que vous avez saisie)</td>
+          <td>Expire au bout de <b>7 jours</b> sans réponse. L'enregistrement de l'invitation — l'adresse saisie et le fait qu'elle a été acceptée ou non — est supprimé <b>30 jours</b> après la réponse ou l'expiration, ou avec votre compte si cela arrive avant.</td>
+        </tr>
+        <tr>
+          <td>Lien de suivi avec votre accompagnant (avec son e-mail)</td>
+          <td>Conservé tant que vos deux comptes existent. Supprimé lorsque l'un des deux comptes est supprimé.</td>
+        </tr>
+        <tr>
+          <td>Code de liaison d'un e-mail à un profil</td>
+          <td>Conservé sous forme de hachage, pas en texte ; expire au bout de 15 minutes ; le code et le hachage de l'adresse sont supprimés au bout d'<b>un jour</b>.</td>
+        </tr>
+        <tr>
+          <td>L'instantané d'état que voient vos accompagnants (votre nom et votre dernière mesure)</td>
+          <td>Une seule ligne remplacée à chaque mise à jour — aucun historique n'en est constitué. Supprimé lorsque vous supprimez votre compte.</td>
+        </tr>
+        <tr>
+          <td>Historique des alertes envoyées à vos accompagnants</td>
+          <td>Conserve le type, la langue et l'heure de l'alerte, la valeur de glycémie pour les alertes d'hypoglycémie (y compris celles du capteur), d'hyperglycémie sévère et de risque d'acidocétose lorsqu'il y en a une, et les glucides pour une alerte de repas. Il ne conserve jamais de valeur de cétones. Conservé tant que votre compte existe, visible par vous dans l'application, et supprimé lorsque vous supprimez votre compte.</td>
+        </tr>
+        <tr>
+          <td>Identifiants de connexion et mesures du capteur</td>
+          <td>L'adresse de votre site Nightscout et votre jeton restent uniquement sur votre téléphone et n'atteignent jamais nos serveurs ; les mesures restent sur votre téléphone et ne font pas partie de la copie synchronisée (la dernière mesure que voit votre accompagnant est conservée dans l'instantané d'état ci-dessus). Les mesures de plus de <b>14 jours</b> sont supprimées à chaque arrivée de nouvelles mesures. Déconnecter le capteur dans l'application, supprimer votre compte ou vous connecter à un autre compte sur le téléphone supprime du téléphone ses identifiants de connexion et ses mesures.</td>
+        </tr>
+        <tr>
+          <td>La liste des lecteurs associés</td>
+          <td>Sur votre téléphone uniquement ; supprimée lorsque vous retirez le lecteur dans l'application.</td>
+        </tr>
+        <tr>
+          <td>Date de la dernière ouverture de l'application et état de la configuration</td>
+          <td>Une seule valeur remplacée chaque jour, conservée tant que votre compte existe. Supprimée lorsque vous supprimez votre compte.</td>
+        </tr>
+        <tr>
+          <td>Reçus d'abonnement et votre formule</td>
+          <td>Conservés tant que votre compte existe. Supprimés lorsque vous supprimez votre compte.</td>
+        </tr>
+        <tr>
+          <td>Avis du store concernant un achat (type et heure de l'avis, hachage du jeton d'achat ou identifiant de transaction — ni e-mail, ni données de santé)</td>
+          <td>Supprimés automatiquement <b>13 mois</b> après leur réception, même après la suppression du compte.</td>
+        </tr>
+        <tr>
+          <td>Trace du reçu après la suppression du compte</td>
+          <td><b>Conservée après la suppression de votre compte</b> : les clés du reçu dans le store (un hachage du jeton d'achat, l'identifiant de transaction ou de commande, et le produit) et son statut (expiration et remboursement éventuel), afin qu'un reçu remboursé ou encore actif ne puisse pas être activé sur un nouveau compte. Elle ne contient ni e-mail, ni le jeton d'achat lui-même, ni données de santé, et elle est supprimée automatiquement un an après la suppression du compte ou l'expiration de l'abonnement enregistrée, selon la date la plus tardive.</td>
+        </tr>
+        <tr>
+          <td>Le jeton de notification de votre appareil (y compris l'appareil d'un accompagnant)</td>
+          <td>Supprimé dès que vous vous déconnectez, ou lorsque le système nous indique que le jeton n'est plus valide.</td>
+        </tr>
+        <tr>
+          <td>Rapports de plantage</td>
+          <td>Débarrassés de toute valeur de santé avant leur envoi ; conservés par Firebase Crashlytics selon la politique de Google (90 jours).</td>
+        </tr>
+        <tr>
+          <td>Hachages de l'appareil et de l'e-mail pour la prévention des abus de l'essai</td>
+          <td><b>Conservés après la suppression de votre compte</b>, car leur seul but est d'empêcher un nouveau compte d'obtenir un second essai, puis supprimés automatiquement <b>24 mois</b> après le premier essai. Ils ne sont liés ni à votre compte ni à vos données, et l'e-mail ou l'identifiant ne peut pas en être retrouvé.</td>
+        </tr>
+        <tr>
+          <td>Hachage de l'adresse réseau pour limiter les comptes d'essai</td>
+          <td>Supprimé au bout de <b>deux jours</b>.</td>
+        </tr>
+        <tr>
+          <td>Un hachage d'une adresse e-mail vers laquelle nos messages ont été rejetés</td>
+          <td>Conservé <b>un an</b> après le dernier rejet, car son seul but est de nous empêcher de renvoyer des codes de connexion à une adresse qui ne les reçoit pas, puis supprimé. Il ne contient pas l'e-mail lui-même, et l'e-mail ne peut pas en être retrouvé.</td>
+        </tr>
+        <tr>
+          <td>Marque Apple DeviceCheck (iPhone)</td>
+          <td>Apple conserve sur ses serveurs une marque pour cet appareil indiquant qu'il a utilisé l'essai, et elle subsiste après la suppression de l'application. Elle ne contient aucune donnée personnelle.</td>
+        </tr>
+      </table>
+      <p class="muted">Lorsque vous supprimez votre compte, chaque ligne qui lui est liée est effacée de nos serveurs dans la même opération, et vos fichiers de sauvegarde dans le cloud sont supprimés en quelques minutes. Seul ce qui est décrit ci-dessus comme conservé subsiste : les hachages de prévention des abus de l'essai, la trace du reçu, les avis du store jusqu'à la fin de leur durée, et le hachage de l'e-mail rejeté — aucun d'eux ne contient votre e-mail ni vos données de santé. Ce que le store (Google Play ou l'App Store) conserve au sujet de vos achats est régi par sa propre politique.</p>
+
+      <h3>Tiers (sous-traitants)</h3>
+      <p>Nous ne vendons pas vos données et ne les partageons avec personne d'autre que ceux listés ici, chacun pour un objectif précis :</p>
+      <table class="proc">
+        <tr><th>Qui</th><th>Pourquoi</th><th>Ce qu'ils reçoivent</th></tr>
+        <tr><td>Supabase</td><td>serveur, authentification, synchronisation et stockage</td><td>tout ce qui est synchronisé et conservé sur notre serveur (ci-dessus)</td></tr>
+        <tr><td>Google — Gemini</td><td>fonctions intelligentes, après votre consentement</td><td>voir la section « IA »</td></tr>
+        <tr><td>Google — Firebase (Crashlytics, Cloud Messaging)</td><td>rapports de plantage nettoyés ; envoi des alertes (sur iPhone via le service de notifications d'Apple)</td><td>rapport de plantage sans e-mail ni valeurs de santé ; jeton de l'appareil et texte de l'alerte</td></tr>
+        <tr><td>Google Play (Facturation, Play Integrity)</td><td>achats et leur vérification ; vérification d'un appareil réel pour l'essai gratuit</td><td>jeton d'achat ; jeton d'intégrité de l'appareil</td></tr>
+        <tr><td>Apple (App Store/StoreKit, DeviceCheck, APNs)</td><td>achats sur iPhone et leur vérification, l'essai, les notifications</td><td>reçu ; jeton de l'appareil ; jeton de notification</td></tr>
+        <tr><td>Resend</td><td>e-mails : codes de connexion et de vérification, l'e-mail de consentement lorsque vous liez un e-mail à un profil, et l'avis envoyé à cette adresse une fois liée</td><td>e-mail du destinataire et texte du message (y compris votre nom et votre e-mail dans l'e-mail de liaison)</td></tr>
+        <tr><td>Meta (Meta App Events)</td><td>mesurer les résultats de nos publicités</td><td>trois événements seulement, avec des informations générales sur l'appareil — détails sous le tableau. Aucune donnée de santé et aucun identifiant publicitaire</td></tr>
+        <tr><td>Open Food Facts</td><td>identifier un aliment à partir d'un code-barres</td><td>le numéro du code-barres uniquement, directement depuis votre téléphone</td></tr>
+        <tr><td>Cloudflare</td><td>hébergement et protection de notre site day1t1.com et de la page du rapport pour le médecin</td><td>Les données habituelles d'une requête à l'ouverture du site (adresse IP, type de navigateur, page demandée). Le code du rapport pour le médecin reste après le # dans le navigateur et n'atteint jamais Cloudflare ; le rapport lui-même est récupéré directement depuis notre serveur. Nous ne conservons rien sur les visiteurs, à part un compteur total de visites.</td></tr>
+        <tr><td>Votre propre site Nightscout</td><td>lire votre capteur</td><td>son adresse et son jeton, directement depuis votre téléphone — pas via notre serveur, et nous ne lui envoyons aucune de vos données ; régi par la politique de son hébergeur</td></tr>
+        <tr><td>Vos accompagnants (si vous les invitez)</td><td>vous suivre</td><td>votre nom, votre dernière mesure et sa tendance, et les alertes que vous autorisez</td></tr>
+        <tr><td>Votre médecin (si vous lui envoyez un lien ou un PDF)</td><td>le rapport</td><td>le contenu du rapport, via un lien ou un fichier que vous créez</td></tr>
+      </table>
+      <p><b>Services de mesure Meta :</b> L'application utilise Meta App Events pour mesurer les résultats de nos publicités. L'application n'envoie à Meta que trois événements : l'installation et l'ouverture de l'application, la création d'un nouveau compte et le début d'un nouvel abonnement. Avec chaque événement, Meta reçoit des informations générales sur l'appareil (modèle, système d'exploitation, langue et adresse IP), le numéro de version de l'application et un identifiant anonyme généré par l'application elle-même. L'application n'envoie aucune donnée de santé, ni votre nom, votre e-mail ou votre numéro de téléphone, ni aucun identifiant publicitaire de votre appareil (ni l'identifiant publicitaire Android, ni l'IDFA d'Apple).</p>
+      <p>Les fichiers CSV que vous exportez depuis LibreView (d'Abbott) ou Dexcom Clarity (de Dexcom) sont lus sur votre téléphone ; l'application ne se connecte pas à ces services. <b>Day1T1 n'est affilié ni à Nightscout, ni à Abbott, ni à Dexcom</b> ; tous les noms sont des marques de leurs propriétaires. Nous ne divulguons vos données à personne d'autre, sauf en vertu d'une décision de justice contraignante.</p>
+      <p class="muted">Certains de ces services exploitent des serveurs en dehors de l'Égypte ; l'utilisation de l'application implique donc un transfert transfrontalier de données.</p>
+
+      <h3>Enfants</h3>
+      <p>Day1T1 ne s'adresse pas aux enfants seuls. <b>Les titulaires d'un compte doivent avoir 16 ans ou plus.</b> Un parent peut suivre un enfant dans un <b>profil</b> au sein de son propre compte, ou lier l'e-mail de l'enfant à ce profil (Pro Plus) afin que l'enfant saisisse ses données depuis son propre téléphone <b>avec le consentement et sous la supervision du parent</b>, et le parent voit ce qu'il saisit. Un parent peut nous demander à tout moment de supprimer les données de son enfant en écrivant au support, ou en supprimant le profil ou le compte.</p>
+
+      <h3>Vos droits — suppression du compte et des données</h3>
+      <p>Vous pouvez <b>supprimer définitivement votre compte et toutes vos données</b> dans l'application : Réglages → <b>Avancé</b> → « Supprimer le compte et les données ». Cela efface vos données de votre téléphone et de notre serveur, les copies synchronisées et les données du capteur sur le téléphone, et ne peut pas être annulé — à l'exception de ce qui est décrit ci-dessus comme conservé. Vous pouvez aussi utiliser la <a href="./delete-account.html">page de suppression du compte</a>, ou écrire au support. Vous pouvez supprimer un seul enregistrement sans supprimer votre compte.</p>
+
+      <h3>Modifications</h3>
+      <p>Nous pouvons mettre à jour cette politique et publierons les modifications, avec leur date, à la même adresse. Si ce qui est envoyé au fournisseur d'IA, ou son destinataire, change, l'application vous redemandera votre consentement.</p>
+
+      <div class="note">⚠️ <b>Avertissement médical :</b> Day1T1 est un outil d'aide. Il ne remplace pas votre médecin et ne prend aucune décision de traitement. Les mesures du capteur sont fournies à titre d'information : si l'une d'elles ne correspond pas à ce que vous ressentez, confirmez-la par une mesure capillaire avant toute dose.</div>
+    </div>
+
+    <footer>© Day1T1 — 2026. جميع الحقوق محفوظة · All rights reserved · Tous droits réservés.</footer>
   </div>
 </body>
 </html>
